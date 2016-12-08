@@ -93,7 +93,7 @@ PS
 
 //#define SDAutoLayoutIssueLog
 
-使用SD遇到的一些问题：
+使用SD遇到的一些问题（请作者勿直接删除，我留下这个只是为了跟大家讨论下的）：
     _countDownView.sd_layout //_countDownView是一个xib自定义View
     //.centerYEqualToView(_seckillImageView) //这是无效的
     .topEqualToView(_seckillImageView)
