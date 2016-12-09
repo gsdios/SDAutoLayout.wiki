@@ -100,4 +100,5 @@ PS
     .leftSpaceToView(_seckillImageView,40) //这里也是无效的，40是直接从父视图的最左边开始的
     .widthIs(65)
     .heightIs(labelH);
+
 如果_countDownView是纯代码的view，就没有问题
